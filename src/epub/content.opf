@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="se: https://standardebooks.org/vocab/1.0 rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
+<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
 	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 		<dc:identifier id="uid">https://standardebooks.org/ebooks/e-e-cummings/the-enormous-room</dc:identifier>
 		<dc:date>2021-01-10T18:43:54Z</dc:date>
@@ -56,12 +56,12 @@
 		<meta property="term" refines="#subject-8">Unknown</meta>
 		<meta property="schema:genre">Autobiography</meta>
 		<meta property="schema:genre">Fiction</meta>
-		<dc:description id="description">E. E. Cummings describes the experiences of his and his fellow inmates’ imprisonment during World War I.</dc:description>
-		<meta id="long-description" property="se:long-description" refines="#description">
+		<dc:abstract>E. E. Cummings describes the experiences of his and his fellow inmates’ imprisonment during World War I.</dc:abstract>
+		<dc:description>
 			&lt;p&gt;In Great War–era France, &lt;a href="https://standardebooks.org/ebooks/e-e-cummings"&gt;&lt;abbr&gt;E. E.&lt;/abbr&gt; Cummings&lt;/a&gt; is lifted, along with his friend &lt;abbr&gt;B.&lt;/abbr&gt;, from his job as an ambulance driver with the Red Cross, and deposited in a jail in La Ferté Macé as a suspected spy. There his life consists of strolls in the &lt;i lang="fr"&gt;cour&lt;/i&gt;, &lt;i lang="fr"&gt;la soupe&lt;/i&gt;, and his mattress in The Enormous Room, the male prisoners’ communal cell. It’s these prisoners whom Cummings describes in lurid detail.&lt;/p&gt;
 			&lt;p&gt;&lt;i&gt;The Enormous Room&lt;/i&gt; is far from a straightforward autobiographical diary. Cummings’ descriptions, peppered liberally with colloquial French, avoid time and, for the most part, place, and instead focus on the personal aspects of his internment, especially in the almost metaphysical description of the most otherworldly of his compatriots: The Delectable Mountains.&lt;/p&gt;
 			&lt;p&gt;During his imprisonment, Cummings’ father petitioned the &lt;abbr&gt;U.S.&lt;/abbr&gt; and French authorities for his liberty. This, and his eventual return home, are described in the book’s introduction.&lt;/p&gt;
-		</meta>
+		</dc:description>
 		<dc:language>en-US</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/8446</dc:source>
 		<dc:source>https://archive.org/details/enormousroom00cummuoft</dc:source>
