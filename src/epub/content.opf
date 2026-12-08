@@ -31,27 +31,27 @@
 		<dc:title id="title">The Enormous Room</dc:title>
 		<meta property="file-as" refines="#title">Enormous Room, The</meta>
 		<dc:subject id="subject-1">Autobiographical fiction</dc:subject>
-		<dc:subject id="subject-2">War stories</dc:subject>
-		<dc:subject id="subject-3">France--Fiction</dc:subject>
-		<dc:subject id="subject-4">Americans--France--Fiction</dc:subject>
-		<dc:subject id="subject-5">World War, 1914-1918--France--Fiction</dc:subject>
-		<dc:subject id="subject-6">Concentration camp inmates--Fiction</dc:subject>
-		<dc:subject id="subject-7">Concentration camps--Fiction</dc:subject>
-		<dc:subject id="subject-8">Ambulance drivers--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85048066</meta>
+		<dc:subject id="subject-2">War stories</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85145220</meta>
+		<dc:subject id="subject-3">France--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008103531</meta>
+		<dc:subject id="subject-4">Americans--France--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2007100590</meta>
+		<dc:subject id="subject-5">World War, 1914-1918--France--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008113816</meta>
+		<dc:subject id="subject-6">Concentration camp inmates--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008100202</meta>
+		<dc:subject id="subject-7">Concentration camps--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2008101150</meta>
+		<dc:subject id="subject-8">Ambulance drivers--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">Unknown</meta>
 		<meta property="schema:genre">Autobiography</meta>
